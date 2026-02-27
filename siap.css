@@ -1,0 +1,505 @@
+        /* ================================
+        Custom Styling - Wildan Portfolio
+        ================================ */
+
+        /* Smooth scroll */
+        html {
+        scroll-behavior: smooth;
+        }
+
+        /* Navbar active link */
+        .nav-link.active {
+        color: #2563eb;
+        font-weight: 600;
+        border-bottom: 2px solid #2563eb;
+        padding-bottom: 2px;
+        }
+
+        /* Project card hover */
+        .project-card {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .project-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Skill badge hover */
+        .skill-badge {
+        transition: background-color 0.3s ease, color 0.3s ease;
+        cursor: default;
+        }
+        .skill-badge:hover {
+        background-color: #2563eb;
+        color: #fff;
+        }
+
+        /* Mobile menu animation */
+        #mobile-menu {
+        transition: max-height 0.4s ease;
+        overflow: hidden;
+        }
+
+        /* Contact form input focus */
+        input, textarea {
+        transition: border-color 0.3s ease, box-shadow 0.3s ease;
+        }
+        input:focus, textarea:focus {
+        border-color: #2563eb;
+        box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.3);
+        }
+
+        /* Footer hover icons */
+        footer a {
+        transition: color 0.3s ease, transform 0.3s ease;
+        }
+        footer a:hover {
+        color: #60a5fa;
+        transform: scale(1.1);
+        }
+
+        /* Button hover */
+        button, .btn {
+        transition: background-color 0.3s ease, transform 0.2s ease;
+        }
+        button:hover, .btn:hover {
+        transform: translateY(-2px);
+        }
+
+        /* Responsive tweaks */
+        @media (max-width: 768px) {
+        .nav-link.active {
+            border-bottom: none;
+        }
+        }
+
+        /* ================================
+        Scroll Animations
+        ================================ */
+        .reveal {
+        opacity: 0;
+        transform: translateY(30px);
+        transition: all 0.8s ease;
+        }
+        .reveal.active {
+        opacity: 1;
+        transform: translateY(0);
+        }
+
+        .fade-left {
+        opacity: 0;
+        transform: translateX(-40px);
+        transition: all 0.8s ease;
+        }
+        .fade-left.active {
+        opacity: 1;
+        transform: translateX(0);
+        }
+
+        .fade-right {
+        opacity: 0;
+        transform: translateX(40px);
+        transition: all 0.8s ease;
+        }
+        .fade-right.active {
+        opacity: 1;
+        transform: translateX(0);
+        }
+    /* ========== 3D Animations ========== */
+
+    /* Tilt effect */
+    .tilt {
+    transform-style: preserve-3d;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .tilt:hover {
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+    }
+
+    /* Glow effect on hover */
+    .tilt:hover .tilt-content {
+    transform: translateZ(20px);
+    filter: drop-shadow(0 0 12px rgba(59,130,246,0.7));
+    }
+
+        /* Smooth scroll di seluruh halaman */
+    html {
+    scroll-behavior: smooth;
+    }
+
+    /* Navbar link dasar */
+    .nav-link {
+    position: relative;
+    transition: transform 0.15s ease, color 0.3s ease;
+    }
+
+    /* Efek tekan */
+    .nav-link:active {
+    transform: scale(0.9);
+    }
+
+    /* Style default garis bawah (hidden) */
+    .nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: -6px;
+    left: 50%;
+    width: 0;
+    height: 2px;
+    background: linear-gradient(to right, #3b82f6, #9333ea);
+    border-radius: 2px;
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+    }
+
+    /* Saat link aktif */
+    .nav-link.active {
+    color: #2563eb;
+    font-weight: 600;
+    }
+    .nav-link.active::after {
+    width: 60%; /* garis bawah muncul dengan animasi */
+    }
+    html {
+  scroll-behavior: smooth; /* scroll halus */
+}
+
+    .nav-link {
+    position: relative;
+    transition: transform 0.15s ease, color 0.3s ease;
+    }
+    .nav-link:active {
+    transform: scale(0.9); /* efek tekan */
+    }
+    .nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: -6px;
+    left: 50%;
+    width: 0;
+    height: 2px;
+    background: linear-gradient(to right, #3b82f6, #9333ea);
+    border-radius: 2px;
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+    }
+    .nav-link.active {
+    color: #2563eb;
+    font-weight: 600;
+    }
+    .nav-link.active::after {
+    width: 60%; /* garis bawah muncul */
+    }
+
+
+    /* Smooth scroll */
+    html {
+    scroll-behavior: smooth;
+    }
+
+    /* ========================
+    NAVBAR LINK - DESKTOP
+    ======================== */
+    nav .nav-link {
+    position: relative;
+    transition: transform 0.15s ease, color 0.3s ease;
+    }
+    nav .nav-link:active {
+    transform: scale(0.9);
+    }
+    nav .nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: -6px;
+    left: 50%;
+    width: 0;
+    height: 2px;
+    background: linear-gradient(to right, #3b82f6, #9333ea);
+    border-radius: 2px;
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+    }
+    nav .nav-link.active {
+    color: #2563eb;
+    font-weight: 600;
+    }
+    nav .nav-link.active::after {
+    width: 60%;
+    }
+
+    /* Highlight animasi bergerak */
+    .highlight {
+    background: linear-gradient(90deg, #3b82f6, #9333ea, #ec4899);
+    background-size: 300%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: gradientFlow 6s ease infinite;
+    }
+
+    @keyframes gradientFlow {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+    }
+
+  
+        /* Reveal animation */
+    .reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease;
+    }
+    .reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+    }
+
+    /* Efek tilt + glow */
+    .tilt {
+    transform-style: preserve-3d;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    will-change: transform;
+    }
+    .tilt:hover {
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+    transform: scale(1.03);
+    }
+
+    /* Efek bounce untuk mobile */
+    .tilt:active {
+    transform: scale(0.97);
+    }
+
+/* Reveal animation */
+    .reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease;
+    }
+    .reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+    }
+
+    /* Project card style */
+    .project-card {
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+    .project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+    }
+
+    /* Tilt effect */
+    .tilt {
+    transform-style: preserve-3d;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    will-change: transform;
+    }
+    .tilt:hover {
+    box-shadow: 0 25px 45px rgba(0,0,0,0.25);
+    }
+
+    /* Bounce effect on mobile */
+    .tilt:active {
+    transform: scale(0.97);
+    }
+
+    /* ================================
+   Certification Card Animations
+================================ */
+    .cert-card {
+    opacity: 0;
+    transform: translateY(40px) scale(0.95);
+    transition: all 0.8s ease, box-shadow 0.3s ease;
+    }
+    .cert-card.active {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    }
+
+    /* Hover effect - desktop */
+    @media (hover: hover) {
+    .cert-card:hover {
+        transform: translateY(-8px) scale(1.02);
+        box-shadow: 0 18px 36px rgba(0, 0, 0, 0.15);
+    }
+
+    /* Shine effect */
+    .cert-card {
+        position: relative;
+        overflow: hidden;
+    }
+    .cert-card::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: -75%;
+        width: 50%;
+        height: 100%;
+        background: linear-gradient(
+        120deg,
+        rgba(255, 255, 255, 0.3) 0%,
+        rgba(255, 255, 255, 0) 80%
+        );
+        transform: skewX(-25deg);
+    }
+    .cert-card:hover::before {
+        left: 125%;
+        transition: left 0.9s ease;
+    }
+    }
+
+    /* Efek tap di mobile */
+    @media (hover: none) {
+    .cert-card:active {
+        transform: scale(0.97);
+    }
+    }
+
+
+        /* ================================
+    Contact Section Animations
+    ================================ */
+
+    /* Fade up animation */
+    .fade-up {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease;
+    }
+    .fade-up.active {
+    opacity: 1;
+    transform: translateY(0);
+    }
+
+    /* Floating icons */
+    .contact-icon {
+    animation: float 3s ease-in-out infinite;
+    }
+    .contact-icon:nth-child(2) {
+    animation-delay: 0.3s;
+    }
+    .contact-icon:nth-child(3) {
+    animation-delay: 0.6s;
+    }
+    @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-6px); }
+    }
+
+    /* Card hover glow */
+    .contact-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .contact-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 24px rgba(59,130,246,0.25);
+    }
+
+    /* Input & textarea glowing focus */
+    #contactForm input:focus, 
+    #contactForm textarea:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 12px rgba(59,130,246,0.4);
+    }
+
+    /* Gradient button animation */
+    button[type="submit"] {
+    background: linear-gradient(90deg, #2563eb, #9333ea, #ec4899);
+    background-size: 300%;
+    transition: background-position 0.5s ease, transform 0.2s ease;
+    }
+    button[type="submit"]:hover {
+    background-position: right center;
+    transform: translateY(-2px) scale(1.03);
+    }
+    button[type="submit"]:active {
+    transform: scale(0.96);
+    }
+
+        /* ================================
+    FOOTER ANIMATIONS
+    ================================ */
+
+    /* Footer reveal on scroll */
+    footer {
+    opacity: 0;
+    transform: translateY(40px) scale(0.98);
+    transition: all 0.9s ease;
+    }
+    footer.active {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    }
+
+    /* Footer link hover glow */
+    footer a {
+    position: relative;
+    z-index: 1;
+    }
+    footer a::after {
+    content: "";
+    position: absolute;
+    bottom: -4px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 2px;
+    background: linear-gradient(to right, #3b82f6, #9333ea, #ec4899);
+    border-radius: 2px;
+    transition: width 0.3s ease;
+    }
+    footer a:hover::after {
+    width: 60%;
+    }
+
+    /* Footer icon hover bounce + glow */
+    footer .flex a i {
+    transition: transform 0.3s ease, text-shadow 0.3s ease;
+    }
+    footer .flex a:hover i {
+    transform: scale(1.2) translateY(-3px);
+    text-shadow: 0 0 12px rgba(96, 165, 250, 0.8);
+    }
+
+    /* Background wave animation */
+    footer {
+    position: relative;
+    overflow: hidden;
+    }
+    footer::before {
+    content: "";
+    position: absolute;
+    top: -40px;
+    left: 0;
+    width: 200%;
+    height: 80px;
+    background: radial-gradient(circle, rgba(59,130,246,0.25) 20%, transparent 70%);
+    animation: wave 6s linear infinite;
+    }
+    @keyframes wave {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+    }
+
+    /* Mobile tweaks (lighter effects) */
+    @media (max-width: 768px) {
+    footer .flex a:hover i {
+        transform: scale(1.1); /* no translate for mobile */
+    }
+    footer::before {
+        height: 60px; /* lebih kecil di hp */
+        opacity: 0.6;
+    }
+    }
+
+        #home {
+    background: url('https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1350&q=80') center/cover no-repeat;
+    }
+
+        #projects {
+    background: url('bc.jpg') center/cover no-repeat;
+    }
+
+
